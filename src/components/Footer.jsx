@@ -11,7 +11,7 @@ export default function Footer() {
           <div>
             <img src={logo} alt="JustPayto" className="h-7 w-auto mb-4" />
             <p className="text-sm text-white/40 leading-relaxed max-w-xs mb-4">
-              The Philippines' most flexible digital payment and payout platform. Secure, fast, and built for Filipinos.
+              JustPayto is one of the Philippines' most flexible payment platforms. Secure, fast, and built for Filipinos.
             </p>
             <div className="flex flex-wrap gap-2">
               {['PCI DSS', 'BSP Reg.', 'SSL 256-bit'].map(b => (
