@@ -1,0 +1,23 @@
+import React, { useEffect, useRef, useState } from 'react'
+
+export default function A() {
+
+  return (
+    <section id="pricing" ref={ref} className="bg-surface py-24 lg:py-32">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+        <div className="text-center mb-14 reveal">
+          <div className="inline-flex items-center gap-2 bg-brand-pale text-brand text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full border border-brand/10 mb-5">
+            Pricing
+          </div>
+          <h2 className="text-4xl lg:text-5xl font-extrabold text-ink leading-tight mb-4">
+            Simple, transparent pricing
+          </h2>
+          <p className="text-muted text-lg max-w-xl mx-auto">
+            No hidden fees. Pay only for what you use. Transaction fees vary by payment method.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  )
+}
