@@ -1,0 +1,151 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+import Navbar from './Navbar'
+import Footer from './Footer'
+
+export default function TermsConditions() {
+  return (
+    <div className="font-sans antialiased">
+      <Navbar />
+      
+      <main className="bg-ink text-white">
+        {/* Header */}
+        <div className="bg-gradient-to-b from-ink to-ink-2 border-b border-white/5">
+          <div className="max-w-4xl mx-auto px-6 lg:px-10 py-20">
+            <h1 className="text-4xl lg:text-5xl font-bold mb-4">Terms & Conditions</h1>
+            <p className="text-lg text-white/60">
+              ACCOUNT HOLDERS (Payee/Recipients/Merchants)
+            </p>
+            <p className="text-sm text-white/40 mt-6">
+              Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+            </p>
+          </div>
+        </div>
+
+        {/* Content */}
+        <div className="max-w-4xl mx-auto px-6 lg:px-10 py-16">
+          
+          {/* Section 1 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">About our Terms of Service</h2>
+            <p className="text-white/70 leading-relaxed">
+              Welcome to JUSTPAYTO. We developed a money transfer service (the “JUSTPAYTO Payments”) to make it easy for you to accept credit and debit card payments, bank-to-bank fund transfer, over-the-counter cash deposits online from your family, friends, and customers so you can focus on your own product or service. <br/><br/>We have tried to draft these Recipient Terms of Service to be readable, but should you have any questions or concerns or would simply like to better understand how we do things at JUSTPAYTO, please do not hesitate to contact us at info JUSTPAYTO. Below is a quick description of the sections in this Agreement, but there are important details in the whole document, so you should read it.
+            </p>
+          </section>
+
+          {/* Section 2 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">The JUSTPAYTO Services</h2>
+            <p className="text-white/70 leading-relaxed mb-4">
+              We provide you with software and service to process your online payments; we will respect and protect your privacy, data and personal information. You run your business, service customer, protect customer’ data, report & pay taxes, and observe all laws, rules, and regulations. JUSTPAYTO may offer other services to you that may be subject to additional or different terms.
+            </p>
+          </section>
+
+          {/* Section 3 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">Registering for JUSTPAYTO</h2>
+            <p className="text-white/70 leading-relaxed mb-4">
+              To create a JUSTPAYTO Account, you need to provide us with a unique username and basic information. Your username will be your personalized “payment address”, your JUSTPAYTO URL. You provide us with basic information about you; we will seek to verify your information (we may work with banks or third parties to do so) and approve your account unless deemed risky (by us, the banks, or our payment processors). You give us permission to do all this, and to periodically update the information or we otherwise must decline to offer JUSTPAYTO Services to you. There are some prohibited activities for which you may not use the JUSTPAYTO Services.
+            </p>
+            <p className="text-white/70 leading-relaxed">
+                Each JUSTPAYTO Account corresponds to a depository account and is non-transferrable. You can have multiple JUSTPAYTO Accounts for several depository accounts; however, usernames cannot be the same. Receiving your Funds from Transactions Funds from your transactions (minus our fees) are paid to you at a schedule communicated to you once your JUSTPAYTO Account is approved. Initial payouts for your transactions are typically sent to your nominated deposit account (ie. bank account) within 1-7 days. A certain amount of your funds may be subject to an additional hold period (e.g. Daily Deposit Limit, Escrow) with terms determined by your membership account and/or sender payment options. You are responsible for refunds, returns, and liable for customer disputes (chargebacks).
+            </p>
+          </section>
+
+          {/* Section 4 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">Chargebacks and Refunds</h2>
+            <p className="text-white/70 leading-relaxed">
+                For valid chargebacks and refunds, we have authority to debit your depository account for the charges and corresponding fees.
+            </p>
+          </section>
+
+          {/* Section 5 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">Termination and Other Legal Terms</h2>
+            <p className="text-white/70 leading-relaxed">
+                We can terminate this agreement at any time (especially if you do something bad). You can also terminate your account anytime. Termination is effective immediately. Termination does not alter your liability for processed payments or related chargebacks.
+            </p>
+          </section>
+
+          {/* Section 6 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">JUSTPAYTO Terms of Service</h2>
+            <p className="text-white/70 leading-relaxed">
+The Terms and Conditions described here constitute a legal agreement (“Agreement”) between an individual, the sole proprietor or business organization listed as the “Recipient” on the service registration page (sometimes referred to as “you,” “your”, “user”), JUSTPAYTO Philippines Corporation (“JUSTPAYTO”), and the Banks (“the banks”, collectively with JUSTPAYTO referred to as “we”, “our” or “us”).
+
+            </p>
+          </section>
+
+          {/* Section 7 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">7. Modifications</h2>
+            <p className="text-white/70 leading-relaxed">
+              JustPayto may revise these terms of service for its website at any time without notice. By using this website, you are agreeing to be bound by the then current version of these terms of service.
+            </p>
+          </section>
+
+          {/* Section 8 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">8. Governing Law</h2>
+            <p className="text-white/70 leading-relaxed">
+              These terms and conditions are governed by and construed in accordance with the laws of the Republic of the Philippines, and you irrevocably submit to the exclusive jurisdiction of the courts in this location.
+            </p>
+          </section>
+
+          {/* Section 9 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">9. Transaction Terms</h2>
+            <div className="space-y-4">
+              <div>
+                <h3 className="text-lg font-semibold text-white/90 mb-2">Account Responsibility</h3>
+                <p className="text-white/70 leading-relaxed">
+                  You are responsible for maintaining the confidentiality of your account information and password. You agree to accept responsibility for all activities that occur under your account.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-lg font-semibold text-white/90 mb-2">Transaction Accuracy</h3>
+                <p className="text-white/70 leading-relaxed">
+                  You agree to provide accurate and complete information for all transactions. JustPayto is not liable for transactions made with incorrect information provided by you.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-lg font-semibold text-white/90 mb-2">Prohibited Activities</h3>
+                <p className="text-white/70 leading-relaxed">
+                  You agree not to use JustPayto for any illegal activities, fraud, money laundering, or any other activity that violates applicable laws and regulations.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* Section 10 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">10. Contact Us</h2>
+            <p className="text-white/70 leading-relaxed mb-4">
+              If you have any questions about these Terms and Conditions, please contact us at:
+            </p>
+            <div className="bg-ink-2 border border-white/10 rounded-lg p-6">
+              <p className="text-white/70">
+                <span className="text-white font-semibold">Email:</span> support@justpayto.com
+              </p>
+              <p className="text-white/70 mt-2">
+                <span className="text-white font-semibold">Address:</span> JustPayto, Inc., Philippines
+              </p>
+            </div>
+          </section>
+
+          {/* Back Link */}
+          <div className="mt-16 pt-8 border-t border-white/10">
+            <Link to="/" className="inline-flex items-center gap-2 text-brand hover:text-brand-mid transition-colors">
+              <span>←</span>
+              <span>Back to Home</span>
+            </Link>
+          </div>
+
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  )
+}

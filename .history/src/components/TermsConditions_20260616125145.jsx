@@ -1,0 +1,206 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+import Navbar from './Navbar'
+import Footer from './Footer'
+
+export default function TermsConditions() {
+  return (
+    <div className="font-sans antialiased">
+      <Navbar />
+      
+      <main className="bg-ink text-white">
+        {/* Header */}
+        <div className="bg-gradient-to-b from-ink to-ink-2 border-b border-white/5">
+          <div className="max-w-4xl mx-auto px-6 lg:px-10 py-20">
+            <h1 className="text-4xl lg:text-5xl font-bold mb-4">Terms & Conditions</h1>
+            <p className="text-lg text-white/60">
+              ACCOUNT HOLDERS (Payee/Recipients/Merchants)
+            </p>
+            <p className="text-sm text-white/40 mt-6">
+              Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+            </p>
+          </div>
+        </div>
+
+        {/* Content */}
+        <div className="max-w-4xl mx-auto px-6 lg:px-10 py-16">
+          
+          {/* Section 1 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">About our Terms of Service</h2>
+            <p className="text-white/70 leading-relaxed">
+              Welcome to JUSTPAYTO. We developed a money transfer service (the “JUSTPAYTO Payments”) to make it easy for you to accept credit and debit card payments, bank-to-bank fund transfer, over-the-counter cash deposits online from your family, friends, and customers so you can focus on your own product or service. <br/><br/>We have tried to draft these Recipient Terms of Service to be readable, but should you have any questions or concerns or would simply like to better understand how we do things at JUSTPAYTO, please do not hesitate to contact us at info JUSTPAYTO. Below is a quick description of the sections in this Agreement, but there are important details in the whole document, so you should read it.
+            </p>
+          </section>
+
+          {/* Section 2 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">The JUSTPAYTO Services</h2>
+            <p className="text-white/70 leading-relaxed mb-4">
+              We provide you with software and service to process your online payments; we will respect and protect your privacy, data and personal information. You run your business, service customer, protect customer’ data, report & pay taxes, and observe all laws, rules, and regulations. JUSTPAYTO may offer other services to you that may be subject to additional or different terms.
+            </p>
+          </section>
+
+          {/* Section 3 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">Registering for JUSTPAYTO</h2>
+            <p className="text-white/70 leading-relaxed mb-4">
+              To create a JUSTPAYTO Account, you need to provide us with a unique username and basic information. Your username will be your personalized “payment address”, your JUSTPAYTO URL. You provide us with basic information about you; we will seek to verify your information (we may work with banks or third parties to do so) and approve your account unless deemed risky (by us, the banks, or our payment processors). You give us permission to do all this, and to periodically update the information or we otherwise must decline to offer JUSTPAYTO Services to you. There are some prohibited activities for which you may not use the JUSTPAYTO Services.
+            </p>
+            <p className="text-white/70 leading-relaxed">
+                Each JUSTPAYTO Account corresponds to a depository account and is non-transferrable. You can have multiple JUSTPAYTO Accounts for several depository accounts; however, usernames cannot be the same. Receiving your Funds from Transactions Funds from your transactions (minus our fees) are paid to you at a schedule communicated to you once your JUSTPAYTO Account is approved. Initial payouts for your transactions are typically sent to your nominated deposit account (ie. bank account) within 1-7 days. A certain amount of your funds may be subject to an additional hold period (e.g. Daily Deposit Limit, Escrow) with terms determined by your membership account and/or sender payment options. You are responsible for refunds, returns, and liable for customer disputes (chargebacks).
+            </p>
+          </section>
+
+          {/* Section 4 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">Chargebacks and Refunds</h2>
+            <p className="text-white/70 leading-relaxed">
+                For valid chargebacks and refunds, we have authority to debit your depository account for the charges and corresponding fees.
+            </p>
+          </section>
+
+          {/* Section 5 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">Termination and Other Legal Terms</h2>
+            <p className="text-white/70 leading-relaxed">
+                We can terminate this agreement at any time (especially if you do something bad). You can also terminate your account anytime. Termination is effective immediately. Termination does not alter your liability for processed payments or related chargebacks.
+            </p>
+          </section>
+
+          {/* Section 6 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">JUSTPAYTO Terms of Service</h2>
+            <p className="text-white/70 leading-relaxed">
+                The Terms and Conditions described here constitute a legal agreement (“Agreement”) between an individual, the sole proprietor or business organization listed as the “Recipient” on the service registration page (sometimes referred to as “you,” “your”, “user”), JUSTPAYTO Philippines Corporation (“JUSTPAYTO”), and the Banks (“the banks”, collectively with JUSTPAYTO referred to as “we”, “our” or “us”).
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">Section A: JUSTPAYTO Services</h2>
+          </section>
+
+          {/* Section 7 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">1. Our Role</h2>
+            <p className="text-white/70 leading-relaxed">
+                JUSTPAYTO Payments helps you accept and process credit card, debit card and other types of payments (collectively “Payments”) from your senders who want to pay you for products or services or transfer money. JUSTPAYTO’s card processing service supports PH-issued card and most non-PH issued Payments with a Visa, MasterCard logo (collectively “the Card Networks”) including credit, debit, and pre-paid. JUSTPAYTO is not a bank or a money services business (“MSB”) and JUSTPAYTO does not offer banking or MSB services as defined by the Banko Sentral ng Pilipinas. In addition, we do not assume any liability for the products or services purchased using JUSTPAYTO Payments. You will be required to register with JUSTPAYTO to use JUSTPAYTO Payments (see Registering for JUSTPAYTO).
+            </p>
+          </section>
+
+          {/* Section 8 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">2. JUSTPAYTO Payments</h2>
+            <p className="text-white/70 leading-relaxed">
+                We provide a Personal Payment Page, an API and other software to enable you to use JUSTPAYTO Payments. We reserve the right to require you install or update any and all software updates to continue using JUSTPAYTO Payments. JUSTPAYTO Payments includes software that manages your recurring payments on our subscription service. JUSTPAYTO Payments also includes software to help you manage recurring and subscription billing charges for your products and services. It is your responsibility to obtain your senders’ consent to be billed on a recurring basis in compliance with applicable legal requirements and Card Network payment rules.
+            </p>
+          </section>
+
+          {/* Section 9 */}
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">3. Authorization for Handling of Funds</h2>
+            <p className="text-white/70 leading-relaxed">
+                By accepting this agreement, you authorize us to receive and disburse funds on your behalf when such funds from your transactions (credit card, debit card, fund transfer, over-the-counter) settle from the Card Networks, Banks, and Affiliates. You further authorize JUSTPAYTO to instruct related services on how your transaction settlement funds should be disbursed to you (deposit on your bank account, conversion to virtual currency, payment for bills, etc) and the timing of such disbursements. Settlement funds will be held in a deposit account at the banks pending disbursement of the funds to you in accordance with the terms of this contract. You agree that you are not entitled to any interest or other compensation associated with the settlement funds held by the banks pending settlement to your designated settlement account, that you have no right to direct that deposit account, and that you may not assign any interest in the deposit account at the banks. We may periodically make available to you information in the JUSTPAYTO dashboard regarding anticipated settlement amounts received on your behalf from the Partner Networks and are being held pending settlement. This settlement information does not constitute a deposit or other obligation of JUSTPAYTO or the banks to you. This settlement information reflected in the JUSTPAYTO dashboard is for reporting and informational purposes only, and you are not entitled to and have no ownership or other rights in settlement funds until such funds are credited to your designated settlement account. Your authorizations set forth herein will remain in full force and effect until your JUSTPAYTO Account is closed or terminated.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">4. Payment Methods</h2>
+            <p className="text-white/70 leading-relaxed">
+                You may only process payments when authorized to do so by your customer (sender). JUSTPAYTO will only process transactions that have been authorized by the applicable Partner Network, bank, or card issuer.<br /><br/>You are solely responsible for verifying the identity of your senders, ensuring that they have authorized the transaction, and determining their eligibility to purchase your products and services. JUSTPAYTO does not guarantee or assume any liability for transactions authorized and completed that are later reversed or charged back (see Chargebacks below). You are solely responsible for all reversed or charged back transactions, regardless of the reason for, or timing of, the reversal or chargeback. JUSTPAYTO may add or remove one or more payment types or networks at any time. If we do so we will use reasonable efforts to give you prior notice of the removal.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">5. Customer Service</h2>
+            <p className="text-white/70 leading-relaxed">
+                We will provide you with customer service to resolve issues relating to your JUSTPAYTO Account, use of the JUSTPAYTO Services, and the distribution of funds to your nominated settlement account. You and you alone are responsible for providing service to your senders for any and all issues related to your products and services, including but not limited to issues arising from the processing of your senders’ money transfer through JUSTPAYTO Payments.
+            </p>
+          </section>
+          
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">6. Taxes</h2>
+            <p className="text-white/70 leading-relaxed">
+                It is your responsibility to determine what, if any, taxes apply to the sale of your products and services and/or the payments you receive in connection with your use of JUSTPAYTO Services (“Taxes”). It is solely your responsibility to assess, collect, report, or remit the correct tax to the proper tax authority. We are not obligated to, nor will we determine whether Taxes apply, or calculate, collect, report, or remit any Taxes to any tax authority arising from any transaction.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">7. Your Data Security Obligations</h2>
+            <p className="text-white/70 leading-relaxed">
+                You are fully responsible for the security of data on your site, through your app, or otherwise in your possession. You agree to comply with all applicable laws and rules in connection with your collection, security, and dissemination of any personal, financial, Bank, or transaction information (defined as “Payment Data”) on your site or through your app. While JUSTPAYTO helps to make compliance easier, you are solely responsible for compliance with any laws, regulations, or rules applicable to your business.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">8. Security and Fraud Controls</h2>
+            <p className="text-white/70 leading-relaxed">
+                JUSTPAYTO is responsible for protecting the security of Payment Data in our possession and will maintain commercially reasonable administrative, technical, and physical procedures to protect all the personal information regarding you and your senders that is stored in our servers from unauthorized access and accidental loss or modification. However, we cannot guarantee that unauthorized third parties will never be able to defeat those measures or use such personal information for improper purposes. You acknowledge that you provide this personal information regarding you and your senders at your own risk. We recommend you review our Privacy Policy, which will help you understand how we collect, use and safeguard the information you provide to us.<br/><br/>JUSTPAYTO may provide or suggest security procedures and controls intended to reduce the risk to you of fraud (“Security Controls”). These Security Controls may include processes or applications that are developed by JUSTPAYTO or by third parties, including but not limited to providing two-factor authentication for logging into your JUSTPAYTO Account. You agree to review all Security Controls and choose those that are appropriate for your business to protect against unauthorized transactions and, if necessary, use other procedures and controls not provided by us. Disabling or failing to properly use Security Controls increases your exposure to unauthorized Card transactions. Keep in mind that you are responsible for the use of lost or stolen data that is used to purchase products or services from your business. We are not liable for and do not insure against losses to you or your senders resulting from the use of lost or stolen data with JUSTPAYTO Payments (including but not limited to losses arising from the use of lost or stolen credit Payments to make purchases from your site or app, or those caused by a compromise of your login credentials).
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">9. Audit Right</h2>
+            <p className="text-white/70 leading-relaxed">
+                If we believe that a security breach or compromise of data has occurred, we may require you to have a third-party auditor that is approved by us conduct a security audit of your systems and facilities and issue a report to be provided to us, our banking partners, and the Card Networks.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">10.Your Privacy</h2>
+            <p className="text-white/70 leading-relaxed">
+                Privacy and the protection of personal information are very important to us. You acknowledge that you have received, read in full, and agree with the terms of our Privacy Policy, linked to and incorporated into this Agreement by reference, which contains your consent to our collection, use, retention, and disclosure of personal information as well as other matters. The Privacy Policy also explains how and for what purposes we collect, use, retain, disclose, and safeguard the personal information provided to us. You acknowledge that we are required to provide your business name and limited information to financial services providers as part of JUSTPAYTO Payments. You specifically consent to the fulfillment of the obligations related to the listing by us or our payment processor and to the listing itself and you waive and hold harmless us or our payment processor from all claims and liabilities you may have as a result of such reporting.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">11.Privacy of Others</h2>
+            <p className="text-white/70 leading-relaxed">
+                You represent to JUSTPAYTO that you are and will continue to be in compliance with all applicable privacy laws. You further represent that you have obtained all necessary rights and consents under applicable law to disclose to JUSTPAYTO – or allow JUSTPAYTO to collect, use, retain, and disclose – any data that you provide to us or authorize us to collect, including information that we may collect directly from your end users via cookies or other means. As between you and JUSTPAYTO, you are solely responsible for disclosing to your senders, as applicable, that you are utilizing JUSTPAYTO Services and providing customer data to JUSTPAYTO.If you receive information about others, including cardholders, through the use of the JUSTPAYTOServices, you must keep such information confidential and may only use it in connection with the JUSTPAYTO Services. You may not disclose or distribute any such information to a third party or use any such information for marketing purposes unless you receive the express consent of the user to do so. You may not disclose card information to any third party, other than in connection with processing a card transaction requested by your customer using JUSTPAYTO Payments.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">12.Restricted Use</h2>
+            <p className="text-white/70 leading-relaxed">
+                You are required to obey all laws, rules, and regulations applicable to your use of the JUSTPAYTO Services (for example, those governing financial services, consumer protections, unfair competition, anti-discrimination, or false advertising). In addition to any other requirements or restrictions set forth in this Agreement, you will not use JUSTPAYTO Payments to (i) utilize the credit available on any Card to provide cash advances to cardholders; (ii) submit any transaction for processing that does not arise from your sale of products or services to a buyer customer, or acceptance of a bona fide charitable donation; (iii) act as a payment intermediary or aggregator or otherwise resell our services on behalf of any third party; (iv) send what you believe to be potentially fraudulent authorizations or fraudulent transaction; or (v) use JUSTPAYTO in a manner that Visa, MasterCard, American Express, Discover, or any other Card Network, banks or payment network might reasonably believe to be an abuse of such network or a violation of its applicable rules.<br/><br/>You further agree not to, nor to permit any third party to, do any of the following with the JUSTPAYTO Services: (i) access or attempt to access JUSTPAYTO systems, programs, or data that are not made available for public use; (ii) copy, reproduce, republish, upload, post, transmit, resell, or distribute in any way material from JUSTPAYTO, JUSTPAYTO’s website, or JUSTPAYTO Services; (iii) permit any third party to use JUSTPAYTO Services via a rental, lease, timesharing, service bureau, or other arrangements; (iv) transfer any rights granted to you under this Agreement; (v) work around any of the technical limitations, use any tool to enable features or functionalities that are otherwise disabled – or decompile, disassemble, or otherwise reverse engineer – except to the extent that such restriction is expressly prohibited by law; (vi) perform or attempt to perform any actions that would interfere with the normal operation, or prevent access to or use by our other users, or impose an unreasonable or disproportionately large load on our infrastructure; or (vii) use in a manner that is not expressly permitted in this Agreement.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">13.Suspicion of Unauthorized or Illegal Use</h2>
+            <p className="text-white/70 leading-relaxed">
+We reserve the right to not authorize or settle any transaction or to terminate your accountwhich we believe is in violation of this Agreement, any other JUSTPAYTO agreement, or exposes you, other JUSTPAYTO users, financial services providers, or JUSTPAYTO to harm or unnecessary risk, including but not limited to fraud and other criminal acts. You grant us authorization to share information with law enforcement about you, your transactions, or your JUSTPAYTOAccount if we reasonably suspect that your use of JUSTPAYTO has been for an unauthorized, illegal, or criminal purpose. Please refer to the Anti-Money Laundering Law, RA9160.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl font-bold mb-4 text-brand">13. Contact Us</h2>
+            <p className="text-white/70 leading-relaxed mb-4">
+              If you have any questions about these Terms and Conditions, please contact us at:
+            </p>
+            <div className="bg-ink-2 border border-white/10 rounded-lg p-6">
+              <p className="text-white/70">
+                <span className="text-white font-semibold">Email:</span> support@justpayto.com
+              </p>
+              <p className="text-white/70 mt-2">
+                <span className="text-white font-semibold">Address:</span> JustPayto, Inc., Philippines
+              </p>
+            </div>
+          </section>
+
+          {/* Back Link */}
+          <div className="mt-16 pt-8 border-t border-white/10">
+            <Link to="/" className="inline-flex items-center gap-2 text-brand hover:text-brand-mid transition-colors">
+              <span>←</span>
+              <span>Back to Home</span>
+            </Link>
+          </div>
+
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  )
+}
