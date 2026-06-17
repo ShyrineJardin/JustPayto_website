@@ -11,7 +11,7 @@ export default function PrivacyPolicy() {
       <main className="bg-ink text-white">
         {/* Header */}
         <div className="bg-gradient-to-b from-ink to-ink-2 border-b border-white/5">
-          <div className="max-w-4xl mx-auto px-6 lg:px-10 py-20">
+          <div className="max-w-4xl mx-auto px-6 lg:px-10 pt-28 pb-10">
             <h1 className="text-4xl lg:text-5xl font-bold mb-4">Privacy Policy</h1>
             <p className="text-lg text-white/60">
               Your privacy is important to us. Learn how JustPayto collects, uses, and protects your personal information.
@@ -155,10 +155,11 @@ export default function PrivacyPolicy() {
             </p>
             <div className="bg-ink-2 border border-white/10 rounded-lg p-6">
               <p className="text-white/70">
-                <span className="text-white font-semibold">Email:</span> privacy@justpayto.com
+                <span className="text-white font-semibold">Email:</span> hello@justpay.to
               </p>
               <p className="text-white/70 mt-2">
-                <span className="text-white font-semibold">Address:</span> JustPayto, Inc., Philippines
+                <span className="text-white font-semibold">Address:</span> JustPayto Philippines Corporation <br/><br/>
+                Unit 814 West Tektite Tower, Philippine Stock Exchange Center, Exchange Road, Ortigas Center, Pasig City 1610
               </p>
             </div>
           </section>

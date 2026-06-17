@@ -11,7 +11,7 @@ export default function TermsConditions() {
       <main className="bg-ink text-white">
         {/* Header */}
         <div className="bg-gradient-to-b from-ink to-ink-2 border-b border-white/5">
-          <div className="max-w-4xl mx-auto px-6 lg:px-10 py-20">
+          <div className="max-w-4xl mx-auto px-6 lg:px-10 pt-28 pb-10">
             <h1 className="text-4xl lg:text-5xl font-bold mb-4">Terms & Conditions</h1>
             <p className="text-lg text-white/60">
               ACCOUNT HOLDERS (Payee/Recipients/Merchants)
