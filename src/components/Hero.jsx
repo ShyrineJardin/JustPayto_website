@@ -69,6 +69,8 @@ export default function Hero() {
           <img
             src={phones}
             alt="JustPayto on mobile"
+            loading="lazy"
+            decoding="async"
             className="w-full max-w-lg lg:max-w-none lg:w-[110%] xl:w-[120%] object-contain drop-shadow-2xl reveal reveal-delay-2"
             style={{ filter: 'drop-shadow(0 40px 80px rgba(0,156,222,0.2))' }}
           />
