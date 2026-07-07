@@ -82,7 +82,7 @@ export default function HowItWorks() {
         <div className="text-center mt-12 reveal">
           <a href="https://home.justpay.to/#early-access" target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark text-white font-bold text-sm px-7 py-3.5 rounded-xl transition-all hover:shadow-2xl hover:shadow-brand/30 group">
-            Start for free
+            Sign up now
             <svg className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
             </svg>

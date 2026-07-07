@@ -40,8 +40,7 @@ export default function Hero() {
           </h1>
 
           <p className="reveal reveal-delay-2 text-lg text-white/55 leading-relaxed max-w-md font-normal">
-            JustPayto is one of the Philippines' most flexible payment platforms.
-            Accept payments, collect bills, donate, and send mass payouts — all from a single shareable page.
+            Simplify how you send and receive money. Accept payments, collect bills, receive donations, and send mass payouts through banks, e-wallets, cards, and over-the-counter payment channels—all from one secure, shareable page.
           </p>
 
           <div className="reveal reveal-delay-3 flex flex-col sm:flex-row gap-3">

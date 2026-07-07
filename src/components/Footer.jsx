@@ -12,7 +12,7 @@ export default function Footer() {
           <div>
             <img src={logo} alt="JustPayto" className="h-7 w-auto mb-4" />
             <p className="text-sm text-white/40 leading-relaxed mb-4">
-              JustPayto is one of the Philippines' most flexible payment platforms. Secure, fast, and built for Filipinos.
+             Simplify how you send and receive money. 
             </p>
             <div className="flex flex-wrap gap-2">
               {['PCI DSS', 'BSP Reg.', 'SSL 256-bit'].map(b => (
@@ -64,7 +64,7 @@ export default function Footer() {
                 Email: support@justpayto.com
               </li>
               <li className="text-sm text-white/40">
-                Philippines
+                Unit 814 West Tektite Tower, Philippine Stock Exchange Center, Exchange Road, Ortigas Center, Pasig City 1610
               </li>
             </ul>
           </div>

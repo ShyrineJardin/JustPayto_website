@@ -83,10 +83,10 @@ export default function Features() {
             Everything you need
           </div>
           <h2 className="text-4xl lg:text-5xl font-extrabold text-ink leading-tight mb-4 text-balance">
-            Built for how Filipinos<br className="hidden lg:block" /> actually pay
+            Payments should be easy.<br className="hidden lg:block" /> Simple. Convenient.
           </h2>
           <p className="text-muted text-lg max-w-xl mx-auto">
-            Whether you're a freelancer, a growing business, or a non-profit — JustPayto has you covered.
+            Avoid the hassle of using complicated apps and working with multiple banks.
           </p>
         </div>
 

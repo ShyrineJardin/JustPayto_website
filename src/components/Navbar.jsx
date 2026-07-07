@@ -27,7 +27,7 @@ export default function Navbar() {
         <ul className="hidden lg:flex items-center gap-1">
           {links.map(l => (
             <li key={l}>
-              <a href={`#${l.toLowerCase().replace(/\s+/g, '-')}`}
+              <a href={`/#${l.toLowerCase().replace(/\s+/g, '-')}`}
                 className="px-4 py-2 text-sm font-medium text-slate-600 hover:text-brand rounded-lg hover:bg-brand-pale transition-colors">
                 {l}
               </a>
@@ -54,7 +54,7 @@ export default function Navbar() {
       {open && (
         <div className="lg:hidden bg-white border-t border-slate-100 px-6 py-5 space-y-1">
           {links.map(l => (
-            <a key={l} href={`#${l.toLowerCase().replace(/\s+/g, '-')}`}
+            <a key={l} href={`/#${l.toLowerCase().replace(/\s+/g, '-')}`}
               onClick={() => setOpen(false)}
               className="block px-3 py-2.5 text-sm font-medium text-slate-700 hover:text-brand rounded-lg hover:bg-brand-pale">
               {l}
