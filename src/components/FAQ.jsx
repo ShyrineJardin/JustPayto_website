@@ -1,12 +1,12 @@
 import React, { useState, useEffect, useRef } from 'react'
 
 const faqs = [
-  { q: 'What is JUSTPAYTO?', a: "JUSTPAYTO is an online payment solution that allows you to make and receive payments or to send and receive money from family, friends or customers. The great thing about JUSTPAYTO is that your money goes straight to your back account for very little fees. What’s even better is you get to customize your payment page to accommodate your personal liking or your business’ branding." },
+  { q: 'What is JUSTPAYTO?', a: "JUSTPAYTO is an online payment solution that allows you to make and receive payments or to send and receive money from family, friends or customers. The great thing about JUSTPAYTO is that your money goes straight to your bank account for very little fees. What’s even better is you get to customize your payment page to accommodate your personal liking or your business’ branding." },
   { q: 'Can I use JUSTPAYTO on my mobile device?', a: 'Yes! JUSTPAYTO is mobile friendly and can be opened from any mobile browser of your choice. However, for the best experience, use Google Chrome and make sure to enable the cookies.' },
   { q: 'How can I contact JUSTPAYTO for questions and assistance?', a: 'For inquiries or assistance, send an email to hello@justpay.to or feel free to chat with us on our site via Messenger with your Facebook Account.' },
   { q: 'Is it free to create a JUSTPAYTO Payment Page?', a: 'Yes! Creating your own JUSTPAYTO Payment Page is free to do. A pre-requisite for the page though is having your own depository account.' },
   { q: 'What countries does JUSTPAYTO support?', a: 'The JUSTPAYTO innovation is starting with the Philippines and will soon add other countries to serve.' },
-  { q: 'How many JUSTPAYTO accounts can I have?', a: 'Each JUSTPAYTO account is linked to a specific bank account/depository account and email address. You may set up as many JUSTPAYTO accounts as you like, as long as you have separate bank/depository accounts and email addresses' },
+  { q: 'How many JUSTPAYTO accounts can I have?', a: 'Each JUSTPAYTO account is linked to a specific bank account/depository account and email address. You may set up as many JUSTPAYTO accounts as you like, as long as you have separate bank/depository accounts and email addresses.' },
 ]
 
 function Item({ q, a }) {

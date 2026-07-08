@@ -24,7 +24,7 @@ export default function About() {
             Secure. Safe. Regulated.
           </h2>
           <p className="text-muted text-lg max-w-xl mx-auto">
-            Every transaction is protected using SHA-2 and 2048-bit encryption, on AWS and Azure servers, along with the banks' existing infrastructure, to guard against unathorized transactions. <br /> <br />
+            Every transaction is protected using SHA-2 and 2048-bit encryption, on AWS and Azure servers, along with the banks' existing infrastructure, to guard against unauthorized transactions. <br /> <br />
             Our PCI-DSS Certification ensures that your transactions are safely transmitted, processed and stored in a secure environment. <br /> <br />
             Transactions are monitored and reported daily to the Anti-Money Laundering Council (AMLC). <br /> <br />
             JustPayto is licensed and regulated by the Bangko Sentral ng Pilipinas (BSP).
